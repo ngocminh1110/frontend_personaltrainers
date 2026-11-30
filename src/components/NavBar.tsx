@@ -20,6 +20,9 @@ function NavBar() {
                 <Button color="inherit" component={NavLink} to="/calendar">
                     Calendar
                 </Button>
+                <Button color="inherit" component={NavLink} to="/statistics">
+                    Statistics
+                </Button>
             </Toolbar>
         </AppBar>
     );
